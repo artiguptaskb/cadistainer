@@ -1,10 +1,16 @@
 # 🏡 CADISTAINER | Creative Art Design Studio
 
-\<p align="center">   \<b>Where Creativity Meets Design!\</b> \</p>
+<p align="center">
+  <strong>Where Creativity Meets Design!</strong>
+</p>
 
-\<p align="center">   A modern and elegant multi-page website for a creative art and interior design studio. \</p>
+<p align="center">
+  A modern and elegant multi-page website for a creative art and interior design studio.
+</p>
 
-\<p align="center">   \<img src="images/Cadistainer.jpg" alt="CADISTAINER Website Preview" width="100%"> \</p>
+<p align="center">
+  <img src="images/Cadistainer.jpg" alt="CADISTAINER Website Preview" width="100%">
+</p>
 
 ---
 
