@@ -4,7 +4,7 @@
 
 \<p align="center">   A modern and elegant multi-page website for a creative art and interior design studio. \</p>
 
-\<p align="center">   \<img src="/images/Cadistainer.jpg" alt="CADISTAINER Website Preview" width="100%"> \</p>
+\<p align="center">   \<img src="./images/Cadistainer.jpg" alt="CADISTAINER Website Preview" width="100%"> \</p>
 
 ---
 
